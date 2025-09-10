@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>College Bus - Registration</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+  <style>
+    /* Reset and base */
+    * {
+      box-sizing: border-box;
+    }
+    body, html {
+      height: 100%;
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background: url('https://image-static.collegedunia.com/public/reviewPhotos/1135677/Screenshot_2025-08-27-13-17-23-035_com.google.android.googlequicksearchbox-edit.jpg') no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+    }
+    .container {
+      background: rgba(29, 53, 87, 0.85);
+      padding: 35px 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 32px 0 rgba(0,0,0,0.37);
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+    }
+    h2 {
+      margin-bottom: 25px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #f1faee;
+    }
+    input, select {
+      width: 100%;
+      padding: 12px 15px;
+      margin: 10px 0 20px 0;
+      border-radius: 8px;
+      border: none;
+      font-size: 16px;
+      outline: none;
+    }
+    input::placeholder, select {
+      color: #555;
+    }
+    button {
+      width: 100%;
+      padding: 14px;
+      background-color: #e63946;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      font-weight: 600;
+      color: white;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #d62828;
+    }
+    .link {
+      margin-top: 15px;
+      font-size: 15px;
+    }
+    .link a {
+      color: #a8dadc;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .link a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Student Registration</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <input type="text" placeholder="Student ID" required />
+      <input type="password" placeholder="Password" required />
+      </select>
+      <button type="submit">Register</button>
+    </form>
+    <div class="link">
+      Already registered? <a href="login.html">Login here</a>
+    </div>
+  </div>
+</body>
+</html>
